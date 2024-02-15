@@ -12,7 +12,7 @@ En este apartado hablamos sobre la problemática del proyecto, hacia donde apunt
 
 ## [📄Informe Técnico](https://github.com/ConsultoraAnalisisDeMercado/PF_CONSULTORA_MID/wiki/4.Informe-Técnico)
 
-Se detalla los procesos de ETL, EDA, Dashboard y Machine Learning, el procedimiento que se realizó y el stack tecnológico que se eligió.
+Se detalla los procesos de ETL, EDA, Dashboard, Machine Learning y la aplicación, el procedimiento que se realizó y el stack tecnológico que se eligió.
 
 ## [📄Feedback de los contribuidores](https://github.com/ConsultoraAnalisisDeMercado/PF_CONSULTORA_MID/wiki/5.Feedback-de-los-contribuidores)
 
